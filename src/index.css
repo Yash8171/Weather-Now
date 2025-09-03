@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body {
+  font-family: system-ui, sans-serif;
+}
+@media (max-width: 640px) {
+  .forecast-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 1rem;
+  }
+  .forecast-container > div {
+    min-width: 140px;
+  }
+}
